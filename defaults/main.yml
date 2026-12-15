@@ -4,4 +4,7 @@ borgbackup_user: {}
 borgbackup_ssh: {}
 borgbackup_config: {}
 borgbackup_timer: {}
+# Logging: pipe borgmatic cron output through logger so failed runs show up
+# in the journal. Set to '' to disable.
+borgmatic_timer_log_cmd: "2>&1 | logger -t borgmatic"
 ...
